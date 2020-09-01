@@ -1,3 +1,5 @@
+
+
 * PreHistory
     * Main Resources
         * Wood
@@ -5,6 +7,20 @@
         * Leaves
     * Guard Type
         * Rock Thrower
+    * Player Crafting
+        * Stone Shaper Job
+        * Woodworker
+        * Breaking stone with nothing in your had (no hammer) yields rocks.
+        * cannot craft planks!
+    * Jobs
+        * Stone Shaper
+            * Stone Bullets (Needs rocks)
+        * Woodworker
+            * Rough cut wood
+            * Hollow Logs
+        * Berry Farmer
+        * Forester
+          
 * StoneAge
     * Main Resources
         * Stone
@@ -20,6 +36,9 @@
         * Wood
     * Guard Type
         * Bow
+    * Get Science Bench (all science before this is through tasks that do not require research cycles. Such as having jobs # placed, number of colonists, # of items crafted)
+    * Jobs
+
 * IronAge
     * Main Resources
         * Iron
