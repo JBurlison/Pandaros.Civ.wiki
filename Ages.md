@@ -33,7 +33,7 @@
         * Copper
         * Tin
         * Bronze
-        * Coal
+        * CharCoal
         * Wood
     * Guard Type
         * Bow
@@ -65,6 +65,8 @@
     * Guard Type
         * Shot Gun
 * InformationAge
+    * Main Resources
+        * Silcion
     * Guard Type
         * Submachine gun
 * RenewablesAge
