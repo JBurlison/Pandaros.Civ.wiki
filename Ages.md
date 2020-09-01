@@ -3,8 +3,9 @@
 * PreHistory
     * Main Resources
         * Wood
-        * Pebbles
+        * Rocks
         * Leaves
+        * Berries
     * Guard Type
         * Rock Thrower
     * Player Crafting
