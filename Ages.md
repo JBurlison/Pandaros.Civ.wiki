@@ -68,7 +68,7 @@
     * Main Resources
         * Silcion
     * Guard Type
-        * Submachine gun
+        * Semi-Auto Rifle
 * RenewablesAge
     * Soloar Power
     * Wind Turbines
